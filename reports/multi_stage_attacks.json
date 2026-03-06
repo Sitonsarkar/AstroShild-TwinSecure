@@ -1,0 +1,94 @@
+{
+  "multi_stage_attack_detection": {
+    "total_windows": 2495,
+    "attack_windows": 2086,
+    "stages_detected": [
+      "persistence"
+    ],
+    "num_sequences": 1,
+    "sample_sequences": [
+      [
+        {
+          "frame_start": 0,
+          "frame_end": 5,
+          "likelihood_ratio": 133505.38152216992,
+          "is_attack": true,
+          "stage": "persistence",
+          "confidence": 1.0
+        },
+        {
+          "frame_start": 1,
+          "frame_end": 6,
+          "likelihood_ratio": 139134.77025291533,
+          "is_attack": true,
+          "stage": "persistence",
+          "confidence": 1.0
+        },
+        {
+          "frame_start": 2,
+          "frame_end": 7,
+          "likelihood_ratio": 153184.11991166056,
+          "is_attack": true,
+          "stage": "persistence",
+          "confidence": 1.0
+        },
+        {
+          "frame_start": 3,
+          "frame_end": 8,
+          "likelihood_ratio": -19169.979092164198,
+          "is_attack": false,
+          "stage": "persistence",
+          "confidence": 0.0
+        },
+        {
+          "frame_start": 4,
+          "frame_end": 9,
+          "likelihood_ratio": -137351.85566285392,
+          "is_attack": false,
+          "stage": "persistence",
+          "confidence": 0.0
+        },
+        {
+          "frame_start": 5,
+          "frame_end": 10,
+          "likelihood_ratio": -126313.82289737079,
+          "is_attack": false,
+          "stage": "persistence",
+          "confidence": 0.0
+        },
+        {
+          "frame_start": 6,
+          "frame_end": 11,
+          "likelihood_ratio": -110535.48956771696,
+          "is_attack": false,
+          "stage": "persistence",
+          "confidence": 0.0
+        },
+        {
+          "frame_start": 7,
+          "frame_end": 12,
+          "likelihood_ratio": -128265.5401917625,
+          "is_attack": false,
+          "stage": "persistence",
+          "confidence": 0.0
+        },
+        {
+          "frame_start": 8,
+          "frame_end": 13,
+          "likelihood_ratio": 2272627.7914526425,
+          "is_attack": true,
+          "stage": "persistence",
+          "confidence": 1.0
+        },
+        {
+          "frame_start": 9,
+          "frame_end": 14,
+          "likelihood_ratio": -21668.651903606777,
+          "is_attack": false,
+          "stage": "persistence",
+          "confidence": 0.0
+        }
+      ]
+    ]
+  }
+}

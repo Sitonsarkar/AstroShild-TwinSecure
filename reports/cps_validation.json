@@ -1,0 +1,15 @@
+{
+  "cps_model_validation": {
+    "total_frames": 2500,
+    "total_violations": 7027,
+    "violation_categories": {
+      "acceleration": 2413,
+      "throttle_brake": 162,
+      "rpm_speed": 2500,
+      "voltage": 18,
+      "steering": 1934,
+      "thermal": 0
+    },
+    "violation_rate": 2.8108
+  }
+}

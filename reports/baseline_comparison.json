@@ -1,0 +1,7 @@
+{
+  "aucs": {
+    "aurora_guardian": 0.9984896628095961,
+    "isolation_forest": 0.9945545569405635,
+    "one_class_svm": 0.9998893317981667
+  }
+}

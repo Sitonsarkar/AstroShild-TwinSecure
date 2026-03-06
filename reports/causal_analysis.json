@@ -1,0 +1,97 @@
+{
+  "causal_inference": {
+    "causal_attribution_samples": [
+      {
+        "frame_id": 3,
+        "attack_score": 0.406,
+        "top_causal_features": [
+          "norm_speedRpmAnomaly",
+          "norm_intakeTempStress",
+          "norm_fuelDrainAnomaly",
+          "norm_thermalStress",
+          "norm_voltageDeviation"
+        ],
+        "feature_attributions": [
+          0.203,
+          0.203,
+          0.203,
+          0.203,
+          0.203
+        ]
+      },
+      {
+        "frame_id": 8,
+        "attack_score": 0.388,
+        "top_causal_features": [
+          "norm_speedRpmAnomaly",
+          "norm_intakeTempStress",
+          "norm_fuelDrainAnomaly",
+          "norm_thermalStress",
+          "norm_voltageDeviation"
+        ],
+        "feature_attributions": [
+          0.194,
+          0.194,
+          0.194,
+          0.194,
+          0.194
+        ]
+      },
+      {
+        "frame_id": 9,
+        "attack_score": 0.333,
+        "top_causal_features": [
+          "norm_speedRpmAnomaly",
+          "norm_intakeTempStress",
+          "norm_fuelDrainAnomaly",
+          "norm_thermalStress",
+          "norm_voltageDeviation"
+        ],
+        "feature_attributions": [
+          0.1665,
+          0.1665,
+          0.1665,
+          0.1665,
+          0.1665
+        ]
+      },
+      {
+        "frame_id": 11,
+        "attack_score": 0.425,
+        "top_causal_features": [
+          "norm_speedRpmAnomaly",
+          "norm_intakeTempStress",
+          "norm_fuelDrainAnomaly",
+          "norm_thermalStress",
+          "norm_voltageDeviation"
+        ],
+        "feature_attributions": [
+          0.2125,
+          0.2125,
+          0.2125,
+          0.2125,
+          0.2125
+        ]
+      },
+      {
+        "frame_id": 13,
+        "attack_score": 0.43,
+        "top_causal_features": [
+          "norm_speedRpmAnomaly",
+          "norm_intakeTempStress",
+          "norm_fuelDrainAnomaly",
+          "norm_thermalStress",
+          "norm_voltageDeviation"
+        ],
+        "feature_attributions": [
+          0.215,
+          0.215,
+          0.215,
+          0.215,
+          0.215
+        ]
+      }
+    ],
+    "counterfactual_explanations": []
+  }
+}

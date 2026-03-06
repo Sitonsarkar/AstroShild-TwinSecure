@@ -1,0 +1,20 @@
+{
+  "adversarial_attacks": {
+    "fgsm_epsilon_0.05": {
+      "clean_accuracy": 0.706,
+      "adversarial_accuracy": 0.7176,
+      "accuracy_drop_percent": -1.6430594900849935
+    },
+    "pgd_epsilon_0.08": {
+      "clean_accuracy": 0.706,
+      "adversarial_accuracy": 0.7368,
+      "accuracy_drop_percent": -4.362606232294625
+    },
+    "certified_robustness": {
+      "mean_mahal_distance": 3.873267328033444,
+      "std_mahal_distance": 1.729335191797183,
+      "min_certified_epsilon": 0.5447084270342201,
+      "note": "Certified defense threshold (empirical)"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "scenarios": {
+    "clean": {
+      "precision": 1.0,
+      "recall": 0.14435389988358557,
+      "f1": 0.25228891149542215,
+      "auc": 0.9984896628095961
+    },
+    "sensor_noise_std0.08": {
+      "precision": 1.0,
+      "recall": 0.16414435389988358,
+      "f1": 0.282,
+      "auc": 0.9968714950635597
+    },
+    "sensor_dropout_25pct": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "auc": 0.9984896628095961
+    },
+    "timing_jitter_2pct": {
+      "precision": 1.0,
+      "recall": 0.13969732246798602,
+      "f1": 0.24514811031664965,
+      "auc": 0.9979256806271766
+    }
+  },
+  "delta_vs_clean": {
+    "sensor_noise_std0.08": {
+      "precision": 0.0,
+      "recall": 0.019790454016298004,
+      "f1": 0.02971108850457782,
+      "auc": -0.001618167746036403
+    },
+    "sensor_dropout_25pct": {
+      "precision": -1.0,
+      "recall": -0.14435389988358557,
+      "f1": -0.25228891149542215,
+      "auc": 0.0
+    },
+    "timing_jitter_2pct": {
+      "precision": 0.0,
+      "recall": -0.00465657741559955,
+      "f1": -0.007140801178772499,
+      "auc": -0.0005639821824194868
+    }
+  },
+  "notes": "Probabilities under perturbation are approximated; plug in model re-eval for exact numbers."
+}
